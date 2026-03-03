@@ -1,0 +1,44 @@
+import React from 'react'
+
+function Cart() {
+ return (
+    <div className="main-content common">
+      <table className='border border-gray-300 shadow-xl rounded-lg'>
+        <tr>
+          <td className="p-[2vw]" colSpan={2}>
+            <h1 className="underline">
+              Billing page
+            </h1>
+          </td>
+        </tr>
+
+        <tr>
+          <td className="p-[2vw]">
+            <label htmlFor="pname">productname</label>
+          </td>
+          <td className="p-[2vw] text-left">
+            <input value={email} onChange={ (event)=>{ handleChange(event) } } className='border border-gray-500 rounded-md px-4 py-2 text-center focus:outline-none focus:border-yellow-600 focus:ring-1 shadow-lg' type="text" id="pname" name="pname" />
+          </td>
+        </tr>
+       
+        <tr>
+          <td className="p-[2vw]">
+            <label htmlFor= "pcost" >pcost:</label>
+          </td>
+          <td className="p-[2vw] text-left">
+            <input type="password" value={password} onChange={ (event)=>{ handleChange(event) } } className='border border-gray-500 rounded-md px-4 py-2 text-center focus:outline-none focus:border-yellow-600 focus:ring-1 shadow-lg' id="pcost" name="pcost"></input>
+          </td>
+        </tr>
+
+        <tr>
+          <td className="p-[2vw] text-center" colSpan={2}>
+            <button onClick={handleSubmit} className='bg-indigo-300 text-white px-6 py-3 rounded-lg shadow-md hover:bg-indigo-700 hover:shadow-xl transition duration-900'>paynow</button>
+          </td>
+        </tr>        
+      </table>
+    </div>
+  )
+}
+
+
+export default Cart
